@@ -1,4 +1,4 @@
-# Heatmap
+# BetterHeatmap
 
 A GitHub-style heatmap widget for Flutter ( With extras **;)** ). Give it a map of dates to numbers, and it
 draws a calendar grid with month labels, weekday labels, and colours that you control.
