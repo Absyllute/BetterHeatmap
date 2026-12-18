@@ -23,13 +23,13 @@ Add the package to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  heatmap: ^0.0.1 # TODO: use the real version once published
+  better_heatmap: ^0.1.0
 ```
 
 Then import it:
 
 ```dart
-import 'package:heatmap/heatmaps.dart';
+import 'package:heatmap/better_heatmap.dart';
 ```
 
 ## Usage
@@ -123,7 +123,7 @@ HeatmapLegend(
 ),
 ```
 
-![An example of the heatmap legend](docs/heatmap_legend.png)
+![An example of the heatmap legend](doc/heatmap_legend.png)
 
 ## Good to know
 ---
@@ -143,7 +143,7 @@ HeatmapLegend(
 ---
 
 - **Issues and feature requests:** open an issue on
-  the [repo](https://github.com/absyllute/heatmap).
+  the [repo](https://github.com/absyllute/better_heatmap).
 - **Contributing:** pull requests are welcome. Please run `dart format .`, `flutter analyze`, and
   `flutter test` before submitting.
 - **Licence:** see [LICENCE](LICENSE).
