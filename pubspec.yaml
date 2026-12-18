@@ -1,6 +1,6 @@
 name: better_heatmap
 description: "A heatmap calendar widget inspired by Github's contribution graph"
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/Absyllute/BetterHeatmap
 
 environment:

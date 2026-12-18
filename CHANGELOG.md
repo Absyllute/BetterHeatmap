@@ -1,3 +1,6 @@
+## 0.1.1
+- Fixed images in the README and the title to reflect the package's renaming
+
 ## 0.1.0 (Initial release)
 - Calendar grid with one column per week and one row per weekday
 - Customisable date range. (Defaults to the current year)
