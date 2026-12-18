@@ -3,10 +3,10 @@
 A GitHub-style heatmap widget for Flutter ( With extras **;)** ). Give it a map of dates to numbers, and it
 draws a calendar grid with month labels, weekday labels, and colours that you control.
 
-![A full-year heatmap](doc/heatmap_full_year.png)
+![A full-year heatmap](https://raw.githubusercontent.com/Absyllute/BetterHeatmap/master/doc/heatmap_full_year.png)
 
 ## Features
----
+
 - Calendar grid with one column per week and one row per weekday
 - Customisable date range. (Defaults to the current year)
 - Start the week on any day (Monday to Sunday)
@@ -18,7 +18,7 @@ draws a calendar grid with month labels, weekday labels, and colours that you co
 - Pure Flutter widgets only. No Material dependency and no native code :)
 
 ## Getting started
----
+
 Add the package to your `pubspec.yaml`:
 
 ```yaml
@@ -33,7 +33,7 @@ import 'package:heatmap/better_heatmap.dart';
 ```
 
 ## Usage
----
+
 
 ### A minimal example showing the current year:
 
@@ -80,14 +80,14 @@ Heatmap(
     : ['MON', '', '', 'THU', '', '', 'SUN'],
 ),
 ```
-![A heatmap with the week starting on Sunday](doc/heatmap_sunday_start.png)
+![A heatmap with the week starting on Sunday](https://raw.githubusercontent.com/Absyllute/BetterHeatmap/master/doc/heatmap_sunday_start.png)
 
 
 
 A full runnable demo is in the [`example`](example) folder.
 
 ## Parameters
----
+
 | Parameter         | Type                 | Default                         | Description                                                              |
 |-------------------|----------------------|---------------------------------|--------------------------------------------------------------------------|
 | `data`            | `Map<DateTime, int>` | required                        | The values to display, keyed by date. Times of day are ignored.          |
@@ -105,7 +105,7 @@ A full runnable demo is in the [`example`](example) folder.
 | `weekStart`       | `int`                | `0`                             | First row of the grid. `0` = Monday, `6` = Sunday.                       |
 
 ## Extra widgets
----
+
 `Heatmap` comes with an extra widget for showing the colours:
 
 ```dart
@@ -123,10 +123,10 @@ HeatmapLegend(
 ),
 ```
 
-![An example of the heatmap legend](doc/heatmap_legend.png)
+![An example of the heatmap legend](https://raw.githubusercontent.com/Absyllute/BetterHeatmap/refs/heads/master/doc/heatmap_legend.png)
 
 ## Good to know
----
+
 
 - **Colours are range-based.** Each `colorSets` key is the minimum value for its colour, so
   `{0: a, 1: b, 30: c}` draws 0 as `a`, 1-29 as `b`, and 30+ as `c`. Always include a `0` key. Dates
@@ -140,7 +140,7 @@ HeatmapLegend(
   `weekStart` must be 0 to 6, and `endDate` must not be before `startDate`.
 
 ## Additional information
----
+
 
 - **Issues and feature requests:** open an issue on
   the [repo](https://github.com/absyllute/BetterHeatmap).
