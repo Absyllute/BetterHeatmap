@@ -2,7 +2,7 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
-import 'package:heatmap/heatmap.dart';
+import 'package:heatmaps/heatmaps.dart';
 
 void main() {
   runApp(const MyApp());
@@ -52,7 +52,7 @@ class _ExamplePageState extends State<ExamplePage> {
   Widget build(BuildContext context) {
     final green = Colors.green.shade700;
 
-    // Opacities of one colour, as the docs recommend.
+    // Opacities of one colour, as the doc recommend.
     final colorSets = <int, Color>{
       1: green.withValues(alpha: 0.25),
       2: green.withValues(alpha: 0.5),
@@ -110,20 +110,8 @@ class _ExamplePageState extends State<ExamplePage> {
 
           Text('Custom legend', style: Theme.of(context).textTheme.titleMedium),
           const SizedBox(height: 8),
-          HeatmapLegend(colorSets: colorSets),
 
-          HeatmapLegend(
-            cellRadius: 3,
-            colorSets: <int, Color>{
-              1: Colors.green.shade700.withValues(alpha: 0.25),
-              2: Colors.green.shade700.withValues(alpha: 0.5),
-              3: Colors.green.shade700.withValues(alpha: 0.75),
-              4: Colors.green.shade700,
-            },
-            cellSize: 14,
-            cellSpacing: 3,
-            labelStyle: TextStyle(fontSize: 11, color: Color(0xFF757575)),
-          ),
+          HeatmapLegend(colorSets: colorSets),
         ],
       ),
     );

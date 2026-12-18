@@ -1,5 +1,4 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter/widgets.dart';
 
 import 'heatmap_logic.dart';
 import 'widgets/day_label_column.dart';
@@ -97,7 +96,7 @@ class Heatmap extends StatelessWidget {
     assert(monthLabels.length == 12, 'monthLabels must have 12 entries');
     assert(weekStart >= 0 && weekStart <= 6, 'weekStart must be 0..6');
 
-    // Defaults come from the docs: 1 Jan and 31 Dec of the current year.
+    // Defaults come from the doc: 1 Jan and 31 Dec of the current year.
     final now = DateTime.now();
     final grid = HeatmapGrid(
       startDate: startDate ?? DateTime(now.year, 1, 1),
