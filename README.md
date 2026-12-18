@@ -143,7 +143,7 @@ HeatmapLegend(
 ---
 
 - **Issues and feature requests:** open an issue on
-  the [repo](https://github.com/absyllute/better_heatmap).
+  the [repo](https://github.com/absyllute/BetterHeatmap).
 - **Contributing:** pull requests are welcome. Please run `dart format .`, `flutter analyze`, and
   `flutter test` before submitting.
 - **Licence:** see [LICENCE](LICENSE).
